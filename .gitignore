@@ -1,0 +1,23 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.idea/
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+*.tmp
+
+# Logs and runtime files
+*.log
+*.pid
+*.pid.lock
+
+# Local environment settings
+.env
+.env.*
+!.env.example
